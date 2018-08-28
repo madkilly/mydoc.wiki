@@ -4,7 +4,7 @@
 低代码工具不同于以前开发的开发工具插件，其最鲜明的特点是有一套图形化的开发语言，低代码工具其实是这套图形开发语言的编译器。此外低代码工具要做到真正的低代码就必须覆盖用户的整个开发流程，代码设计、前端界面、后端逻辑、数据结构、部署发布都要有相应的支持。outsystem产品已经比较成熟了，我们的微服务开发工具起步阶段可以先覆盖微服务开发的核心步骤，减少一些工作量。
 
 ## outsystem概览
-![](./img/fig1.jpg)
+![](https://github.com/madkilly/mydoc/blob/master/doc_low_code/img/fig1.jpg)
 
 上面是outsystem的界面，这款工具给人的第一印象并不像一个IDE，而是更像PowerDisigner这类的设计工具。整个工具是看不到一段代码得，完全靠拖拽完成开发。
 
@@ -30,7 +30,7 @@ outsystem具有四种编辑器：
 在普通的app开发过程中后端有后端的逻辑和数据，前端有前端的逻辑和数据。而且近年来时兴的前后端分离和前端工程化导致app开发前后端基本上割裂的。但是outsystem的开发模型有在数据和逻辑方面有些模糊前后端的区别，一份数据结构前后端是都可以用的。
 
 四种编辑器的文件结构：
-![](./img/fig2.jpg)
+![](https://github.com/madkilly/mydoc/blob/master/doc_low_code/img/fig2.jpg)
 
 ## outsystem能力
 
@@ -40,7 +40,7 @@ outsystem的UI设计能力相当不错，首先是图形化的的编辑器。之
 
 ### 数据开发
 
-![](./img/fig3.jpg)
+![](https://github.com/madkilly/mydoc/blob/master/doc_low_code/img/fig3.jpg)
 
 数据开发这块，用什么数据库？、怎么部署？、怎么灾备？这些东西都被开发工具屏蔽了，直接从建模开始，建好了数据模型能自动生成数据实体。生成实体以后还可以更具表属性自动生成查询方法，如果有比较特殊的查询要求还能够自己写filter，联表查询等操作实现起来都比较容易。
 
@@ -76,10 +76,10 @@ outsystem是带有调试系统的，这个其实挺有趣的。能够再我们�
 
 平台为应用提供了整个声明周期的支持，主要由工厂、监控、管理、分析这四个模块提供。这部分功能很多都是需要付费的。
 
-![](./img/fig4.jpg)
+![](https://github.com/madkilly/mydoc/blob/master/doc_low_code/img/fig4.jpg)
 
 **部署功能**真的是一件部署，点一下就能够在网上访问了。没有资源配置之类的环节，操作很便捷，体验不错。看了一下平台上的设置部署也是分环境的开发环境和生产环境。
-![](./img/fig5.jpg)
+![](https://github.com/madkilly/mydoc/blob/master/doc_low_code/img/fig5.jpg)
 
 红圈的这个按钮点一下就发布了，所见即所得。这个是我发布的一个helloworld示例： <a href ="https://kai-zhu.outsystemscloud.com/testzhumod1/">示例地址</a>
 
