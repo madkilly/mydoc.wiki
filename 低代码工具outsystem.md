@@ -78,7 +78,7 @@ outsystem是带有调试系统的，这个其实挺有趣的。能够再我们�
 
 ![](https://github.com/madkilly/mydoc/blob/master/doc_low_code/img/fig4.jpg)
 
-**部署功能**真的是一件部署，点一下就能够在网上访问了。没有资源配置之类的环节，操作很便捷，体验不错。看了一下平台上的设置部署也是分环境的开发环境和生产环境。
+**部署功能**真的是一键部署，点一下就能够在网上访问了。没有资源配置之类的环节，操作很便捷，体验不错。看了一下平台上的设置部署也是分环境的开发环境和生产环境。
 ![](https://github.com/madkilly/mydoc/blob/master/doc_low_code/img/fig5.jpg)
 
 红圈的这个按钮点一下就发布了，所见即所得。这个是我发布的一个helloworld示例： <a href ="https://kai-zhu.outsystemscloud.com/testzhumod1/">示例地址</a>
